@@ -1,0 +1,37 @@
+name: Redraw profile
+
+on:
+  schedule:
+    - cron: '30 19 * * *' # 01:00 IST
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['scripts/**']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: redraw
+  cancel-in-progress: true
+
+jobs:
+  redraw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Draw cards
+        run: node scripts/build.mjs
+        env:
+          # The built-in token sees public data and your public contribution calendar.
+          GH_TOKEN: ${{ secrets.PROFILE_TOKEN || github.token }}
+      - name: Commit if anything changed
+        run: |
+          git add -A README.md assets
+          if git diff --cached --quiet; then echo "Nothing to redraw."; exit 0; fi
+          git -c user.name="profile-bot" -c user.email="41898282+github-actions[bot]@users.noreply.github.com" \
+            commit -m "chore: redraw profile cards"
+          git push

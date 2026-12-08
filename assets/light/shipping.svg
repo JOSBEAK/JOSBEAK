@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="40" viewBox="0 0 840 40" role="img" aria-label="Now shipping">
+<title>Now shipping</title>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.2)}}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+@media (prefers-reduced-motion: reduce){.blink,.pulse{animation:none}}
+
+</style>
+<rect x="4" y="16" width="10" height="10" rx="2" fill="#d4ff3a" stroke="#0b0e11"/><text x="24" y="26" class="s" font-size="16" font-weight="800" fill="#1f2328">Now shipping</text><text x="664.4" y="26" class="m" font-size="11" textLength="171.6" lengthAdjust="spacingAndGlyphs" fill="#818b98">the repos I pushed to last</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="136" viewBox="0 0 412 136" role="img" aria-label="watchparty: Watch videos together in perfect sync. WebRTC webcams and live chat, no accounts.">
+<title>watchparty: Watch videos together in perfect sync. WebRTC webcams and live chat, no accounts.</title>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.2)}}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+@media (prefers-reduced-motion: reduce){.blink,.pulse{animation:none}}
+
+</style>
+<rect x=".5" y=".5" width="411" height="135" rx="16" fill="#ffffff" stroke="#d1d9e0"/><text x="22" y="40" class="s" font-size="17" font-weight="800" fill="#1f2328">watchparty</text><text x="372.0" y="38" class="m" font-size="14" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#818b98">↗</text><text x="22" y="68" class="s" font-size="13" fill="#59636e">Watch videos together in perfect sync. WebRTC webcams</text><text x="22" y="87" class="s" font-size="13" fill="#59636e">and live chat, no accounts.</text><circle cx="27" cy="113" r="5" fill="#3178c6"/><text x="38.0" y="117" class="m" font-size="11" textLength="66.0" lengthAdjust="spacingAndGlyphs" fill="#59636e">TypeScript</text><text x="271.2" y="117" class="m" font-size="11" textLength="118.8" lengthAdjust="spacingAndGlyphs" fill="#818b98">★ 1 · pushed today</text>
+</svg>

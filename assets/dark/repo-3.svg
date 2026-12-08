@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="412" height="136" viewBox="0 0 412 136" role="img" aria-label="DumbTasks: A dumb task manager that opens with ctrl + command + T.">
+<title>DumbTasks: A dumb task manager that opens with ctrl + command + T.</title>
+<style>
+.s{font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, 'Helvetica Neue', Arial, sans-serif}.m{font-family:ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace}
+@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0}}
+@keyframes pulse{0%{opacity:.9;transform:scale(1)}100%{opacity:0;transform:scale(2.2)}}
+.blink{animation:blink 1.1s steps(1) infinite}
+.pulse{transform-box:fill-box;transform-origin:center;animation:pulse 1.8s ease-out infinite}
+@media (prefers-reduced-motion: reduce){.blink,.pulse{animation:none}}
+
+</style>
+<rect x=".5" y=".5" width="411" height="135" rx="16" fill="#0f1318" stroke="#262c36"/><text x="22" y="40" class="s" font-size="17" font-weight="800" fill="#f0f3f6">DumbTasks</text><text x="372.0" y="38" class="m" font-size="14" textLength="8.4" lengthAdjust="spacingAndGlyphs" fill="#656d76">↗</text><text x="22" y="68" class="s" font-size="13" fill="#9198a1">A dumb task manager that opens with ctrl + command + T.</text><circle cx="27" cy="113" r="5" fill="#F05138"/><text x="38.0" y="117" class="m" font-size="11" textLength="33.0" lengthAdjust="spacingAndGlyphs" fill="#9198a1">Swift</text><text x="258.0" y="117" class="m" font-size="11" textLength="132.0" lengthAdjust="spacingAndGlyphs" fill="#656d76">★ 2 · pushed 3mo ago</text>
+</svg>
