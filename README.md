@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/heatmap.svg"><img alt="446 contributions in the last 6 months" src="assets/light/heatmap.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/heatmap.svg"><img alt="427 contributions in the last 6 months" src="assets/light/heatmap.svg" width="100%"></picture>
 </p>
 
 <p align="center">
