@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg"><img alt="1,024 contributions in the last year" src="assets/light/stats.svg" width="100%"></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/stats.svg"><img alt="1,011 contributions in the last year" src="assets/light/stats.svg" width="100%"></picture>
 </p>
 
 <p align="center">
